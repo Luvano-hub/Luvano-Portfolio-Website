@@ -1,16 +1,70 @@
-# React + Vite
+# Luvano Zaal - Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![Portfolio Screenshot](readme-assets/portfolio-screenshot.png?raw=true&width=800)
 
-Currently, two official plugins are available:
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)]()
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)]()
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)]()
+[![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)]()
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## ℹ️ About The Project
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+A modern, high-performance portfolio website engineered with React and Tailwind CSS, featuring a cosmic-themed design system with dynamic animations and responsive layouts. The project demonstrates advanced frontend development techniques and optimized build processes.
 
-## Expanding the ESLint configuration
+Built with a component-based architecture using React hooks and functional components, the website leverages Vite for rapid development and optimized production builds. The styling utilizes Tailwind CSS with custom configurations for consistent design tokens and utility-first development.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Technology Stack & Implementation
+
+| Technology | Purpose & Implementation |
+| :--- | :--- |
+| **React 18** | Component-based UI architecture with hooks for state management and lifecycle |
+| **Vite** | Build tool and dev server for fast hot module replacement and optimized bundles |
+| **Tailwind CSS** | Utility-first CSS framework with custom theme configuration and responsive design |
+| **Lucide React** | Lightweight icon library for consistent iconography across the interface |
+| **CSS Custom Properties** | Dynamic theming system for dark/light mode with smooth transitions |
+
+---
+
+## ✨ Technical Features & Components
+
+| Component | Technical Implementation |
+| :--- | :--- |
+| **Hero Section** | Animated starfield using canvas-like CSS animations, smooth scroll navigation |
+| **Navigation System** | Fixed navbar with scroll detection, mobile hamburger menu with backdrop blur |
+| **Theme Engine** | CSS custom properties with localStorage persistence for dark/light modes |
+| **Skills Filter** | State-driven filtering system with category-based skill organization |
+| **Project Gallery** | Responsive grid layout with hover transformations and external linking |
+| **Contact System** | Centered contact cards with semantic HTML and social media integration |
+
+## 🎨 Design System & Architecture
+
+- **Color System**: CSS custom properties with HSL values for consistent theming
+- **Typography**: Scalable font system with proper hierarchy and readability
+- **Layout**: CSS Grid and Flexbox for responsive, mobile-first layouts
+- **Animations**: Custom keyframe animations and smooth CSS transitions
+- **Icons**: SVG-based icon system with consistent sizing and coloring
+
+## ⚡ Performance Optimizations
+
+- **Code Splitting**: React lazy loading and suspense for optimal bundle size
+- **Image Optimization**: Properly sized images with modern formats and lazy loading
+- **CSS Optimization**: Purged unused styles and minimized CSS in production
+- **Build Optimization**: Vite-powered tree shaking and minification
+
+## 🔗 Live Links
+
+| Type | Link |
+| :--- | :--- |
+| **Live Website** | [https://luvano-portfolio-website.vercel.app/](https://luvano-portfolio-website.vercel.app/) |
+| **GitHub Repository**| [https://github.com/Luvano-hub/portfolio-website](https://github.com/Luvano-hub/portfolio-website) |
+
+---
+
+## 📧 Contact
+
+- **Email**: luvanozaal4@gmail.com
+- **Phone**: 082 321 0575
+- **LinkedIn**: [linkedin.com/in/luvano-zaal](https://www.linkedin.com/in/luvano-zaal)
+- **Location**: Edenvale, GP, South Africa
