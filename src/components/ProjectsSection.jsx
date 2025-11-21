@@ -3,16 +3,16 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "EduCarpool",
-    description: "Real-time Android carpooling platform built for university students.",
+    title: "EduCarpool (full-stack Android app)",
+    description: "Real-time Android carpooling platform built for university students. Utilizes Google Maps API for navigation and Supabase for backend services to facilitate safe and efficient ride-sharing among peers.",
     image: "/projects/EduCarpool.png",
     tags: ["Java", "Google Maps API", "Supabase"],
-    demoUrl: "#",
+    demoUrl: "https://github.com/Luvano-hub/EduCarpool",
     githubUrl: "https://github.com/Luvano-hub/EduCarpool",
   },
   {
     id: 2,
-    title: "Shop_luvanski",
+    title: "Shop_luvanski: C2C E-Commerce Platform (Full Stack)",
     description: "C2C E-commerce platform built with PHP/MySQL to empower informal small-scale vendors in the South African market.",
     image: "/projects/Shopluvanski.jpg",
     tags: ["PHP", "MySQL", "HTML", "CSS"],
@@ -26,8 +26,17 @@ const projects = [
       "Visually dynamic React portfolio with animated backgrounds and Tailwind CSS styling. Showcases projects with smooth interactions and a clean responsive design.",
     image: "/projects/PortfolioWebsite.png",
     tags: ["React", " Javasript ", "Node.js", "CSS"],
-    demoUrl: "#",
-    githubUrl: "#",
+    demoUrl: "https://luvano-portfolio-website.vercel.app/",
+    githubUrl: "https://github.com/Luvano-hub/Luvano-Portfolio-Website",
+  },
+  {
+    id: 4,
+    title: "Evogym - Fitness Website (Frontend)",
+    description: "A modern, responsive gym website built with React, TypeScript, and Tailwind CSS. Features smooth animations with Framer Motion, custom UI components, and a clean, professional design perfect for fitness businesses.", 
+    image: "/projects/fitness-website-screenshot.png",
+    tags: ["TypeScript", "React", "TailwindCSS"],
+    demoUrl: "https://typescript-fitness-website-ogpi1dovp-luvanos-projects.vercel.app/", 
+    githubUrl: "	https://github.com/Luvano-hub/Typescript-Fitness-Website",
   },
 ];
 
@@ -45,9 +54,9 @@ export const ProjectsSection = () => {
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projects.map((project, key) => (
+          {projects.map((project) => (
             <div
-              key={key}
+              key={project.id}
               className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover"
             >
               <div className="h-48 overflow-hidden">
@@ -61,7 +70,10 @@ export const ProjectsSection = () => {
               <div className="p-6">
                 <div className="flex flex-wrap gap-2 mb-4">
                   {project.tags.map((tag) => (
-                    <span className="px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary-foreground">
+                    <span 
+                      key={tag}
+                      className="px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary-foreground"
+                    >
                       {tag}
                     </span>
                   ))}

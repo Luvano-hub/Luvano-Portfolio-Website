@@ -48,7 +48,7 @@ export const AboutSection = () => {
                 <div className="text-left">
                   <h4 className="font-semibold text-lg"> Web Development</h4>
                   <p className="text-muted-foreground">
-                    Building responsive, full-stack web apps with Spring Boot, React, and cloud integration for scalable solutions.
+                    Building responsive, full-stack web applications using Java with Spring Boot, complemented by modern frontend technologies including JavaScript, React, TypeScript, and CSS for comprehensive web solutions.
                   </p>
                 </div>
               </div>
@@ -61,7 +61,7 @@ export const AboutSection = () => {
                 <div className="text-left">
                   <h4 className="font-semibold text-lg">App Development</h4>
                   <p className="text-muted-foreground">
-                    Developing full-stack Android (Java) and iOS (Swift/Xcode) apps with real-time features and seamless API connectivity.
+                    Developing full-stack Android (Java) and iOS (Swift/Xcode) apps with real-time features, seamless API connectivity, and robust backend service integration.
                   </p>
                 </div>
               </div>
@@ -75,7 +75,7 @@ export const AboutSection = () => {
                 <div className="text-left">
                   <h4 className="font-semibold text-lg">Project Management</h4>
                   <p className="text-muted-foreground">
-                   Leading agile development with efficient sprint planning, version control, and automated CI/CD pipelines.
+                   Leading agile development with efficient sprint planning, version control, and automated CI/CD pipelines. Successfully managed collaborative projects like EduCarpool, receiving excellent feedback from stakeholders.
                   </p>
                 </div>
               </div>
